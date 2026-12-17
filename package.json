@@ -73,7 +73,7 @@
     "onLanguage:proto3"
   ],
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/vscode": "1.146.0",
     "@vscode/vsce": "^4.1.1",
     "oxfmt": "^0.80.0",
